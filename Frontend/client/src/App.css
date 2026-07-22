@@ -1,0 +1,216 @@
+body {
+  margin: 0;
+  background: #f1f5f9;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
+/* Navbar */
+
+.navbar {
+
+  background: #1e293b;
+  color: white;
+
+  padding: 18px 40px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+}
+
+
+.navbar h2 {
+
+  margin: 0;
+
+}
+
+
+
+
+
+/* Main Content */
+
+.content {
+
+  padding: 30px;
+
+}
+
+
+
+
+
+/* Dashboard Cards */
+
+.cards {
+
+  display: flex;
+  gap: 25px;
+  margin-bottom: 30px;
+
+}
+
+
+
+.cardBox {
+
+  background: white;
+
+  width: 250px;
+
+  padding: 25px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+}
+
+
+
+.cardBox h3 {
+
+  color:#64748b;
+
+}
+
+
+
+.cardBox h1 {
+
+  color:#2563eb;
+
+}
+
+
+
+
+
+/* Form */
+
+.formCard {
+
+
+background:white;
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+margin-bottom:30px;
+
+
+}
+
+
+
+.formCard form {
+
+
+display:flex;
+
+gap:15px;
+
+flex-wrap:wrap;
+
+
+}
+
+
+
+.form-control {
+
+width:250px;
+
+padding:12px;
+
+
+}
+
+
+
+
+
+/* Table */
+
+
+.tableCard {
+
+
+background:rgb(255, 255, 255);
+
+padding:30px;
+
+border-radius:15px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+
+
+}
+
+
+
+.tableCard h2,
+.formCard h2 {
+
+margin-bottom:20px;
+
+color:#1e293b;
+
+}
+
+
+
+
+
+table {
+
+border-radius:10px;
+
+overflow:hidden;
+
+}
+
+
+
+
+
+.btn {
+
+border-radius:8px;
+
+}
+
+
+
+
+@media(max-width:768px){
+
+
+.cards{
+
+flex-direction:column;
+
+}
+
+
+.formCard form{
+
+flex-direction:column;
+
+}
+
+
+.form-control{
+
+width:100%;
+
+}
+
+
+}
